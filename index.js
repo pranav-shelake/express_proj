@@ -1,8 +1,9 @@
+import 'dotenv/config'
 import express from 'express'
 
 const app = express()
 
-const port = 3000
+const port = process.env.PORT || 3000
 
 // // Create routes :
 // app.get("/", (req, res) => {   // Handle GET requests/ Retrieve data
